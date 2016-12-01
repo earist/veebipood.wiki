@@ -17,7 +17,7 @@ Kommentaaride lisamine tuleb kaasa eelnevalt mainitud mooduliga Product Comments
 Kuna reCAPTCHA lisamiseks pakub Prestashop vaid tasulisi mooduleid Prestashop Addons Marketplace keskkonnas üsna kalli hinnaga, siis neid ma tellima ei hakanud ning moodulite seas ei olnud ka teist alternatiivi. Selle asemel leidsin SlideCaptcha, allalaadimislink aadressil https://catalogo-onlinersi.net/en/add-ons-prestashop-modules/264-slide-captcha-prestashop-module.html . Selleks et moodul ise üles laadida, tuleb Modules and Services alt valida Add a New Module ning üles laadida antud .zip fail. Seejärel see moodul üles otsida, alla laadida, seadistada. Lisaks vastav koodirida {include file="$tpl_dir./../../modules/slidecaptcha/views/templates/front/slidecaptcha.tpl"} lisada contact-form.tpl (htdocs-themes-"teemanimi"-contact-form.tpl) soovitavale kohale. Peale seda tuli liikuda Advanced Parameters- Performance ning Template compilation muuta Force compilation'ks ja tühendada vahemälu, et muudatused ka kontakti lehel avalduksid.
 
 ## Saidile on lisatud Google Analytics.
-Pilt tõestuseks.
+[Link](http://www.tlu.ee/~earist/veebiarendus/analytics.png) tõestuseks.
 
 ## Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.
 Pilt.
