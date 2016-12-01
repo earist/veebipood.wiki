@@ -11,16 +11,16 @@ Sisu muutmiseks on kasutatud Prestashopi erinevaid mooduleid ja standartseid sea
 Hinnangute andmiseks on Prestashopil olemas eraldi moodul (Modules and Services) Product Comments. Selleks tuleb tasuta moodul alla laadida ja konfigureerida oma soovi järgi. Hinnangu/kommentaaride ala kuvatakse tootepildi kõrval.
 
 ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.
-Kommentaaride lisamine tuleb kaasa eelnevalt mainitud mooduliga Product Comments.
+Kommentaaride lisamine tuleb kaasa eelnevalt mainitud mooduliga Product Comments. [Pilt](http://www.tlu.ee/~earist/veebiarendus/rating.png).
 
 ## Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.
-Kuna reCAPTCHA lisamiseks pakub Prestashop vaid tasulisi mooduleid Prestashop Addons Marketplace keskkonnas üsna kalli hinnaga, siis neid ma tellima ei hakanud ning moodulite seas ei olnud ka teist alternatiivi. Selle asemel leidsin SlideCaptcha, allalaadimislink aadressil https://catalogo-onlinersi.net/en/add-ons-prestashop-modules/264-slide-captcha-prestashop-module.html . Selleks et moodul ise üles laadida, tuleb Modules and Services alt valida Add a New Module ning üles laadida antud .zip fail. Seejärel see moodul üles otsida, alla laadida, seadistada. Lisaks vastav koodirida {include file="$tpl_dir./../../modules/slidecaptcha/views/templates/front/slidecaptcha.tpl"} lisada contact-form.tpl (htdocs-themes-"teemanimi"-contact-form.tpl) soovitavale kohale. Peale seda tuli liikuda Advanced Parameters- Performance ning Template compilation muuta Force compilation'ks ja tühendada vahemälu, et muudatused ka kontakti lehel avalduksid.
+Kuna reCAPTCHA lisamiseks pakub Prestashop vaid tasulisi mooduleid Prestashop Addons Marketplace keskkonnas üsna kalli hinnaga, siis neid ma tellima ei hakanud ning moodulite seas ei olnud ka teist alternatiivi. Selle asemel leidsin SlideCaptcha, allalaadimislink aadressil https://catalogo-onlinersi.net/en/add-ons-prestashop-modules/264-slide-captcha-prestashop-module.html . Selleks et moodul ise üles laadida, tuleb Modules and Services alt valida Add a New Module ning üles laadida antud .zip fail. Seejärel see moodul üles otsida, alla laadida, seadistada. Lisaks vastav koodirida {include file="$tpl_dir./../../modules/slidecaptcha/views/templates/front/slidecaptcha.tpl"} lisada contact-form.tpl (htdocs-themes-"teemanimi"-contact-form.tpl) soovitavale kohale. Peale seda tuli liikuda Advanced Parameters- Performance ning Template compilation muuta Force compilation'ks ja tühendada vahemälu, et muudatused ka kontakti lehel avalduksid. [Pilt 1](http://www.tlu.ee/~earist/veebiarendus/captcha.png) ja [pilt 2](http://www.tlu.ee/~earist/veebiarendus/include_captcha.png).
 
 ## Saidile on lisatud Google Analytics.
 [Link](http://www.tlu.ee/~earist/veebiarendus/analytics.png) tõestuseks.
 
 ## Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.
-Pilt.
+[Pilt](http://www.tlu.ee/~earist/veebiarendus/kylgmenu.png).
 
 ## Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.
 
