@@ -11,16 +11,20 @@ Sisu muutmiseks on kasutatud Prestashopi erinevaid mooduleid ja standartseid sea
 Hinnangute andmiseks on Prestashopil olemas eraldi moodul (Modules and Services) Product Comments, mis sisaldab ka 5-star ratingut. Selleks tuleb tasuta moodul alla laadida ja konfigureerida oma soovi järgi. Hinnangu/kommentaaride ala kuvatakse tootepildi kõrval. Lisaks lisasin toodetele tooteomadused- materjali ja stiili (Catalog-Product Features- Add new feature). Iga omaduse alla lisasin alamkategooria omadused (nt puuvill, plastik, linane). Salvestatud omadusi saab lisada toodete lisamise käigus (Catalog-Products- Add new- Features).
 
 ## Saidil saab lisada kommentaare postitustele või e-poe puhul toodetele, soovitavalt DISQUS.
-Kommentaaride lisamine tuleb kaasa eelnevalt mainitud mooduliga Product Comments. [Pilt](http://www.tlu.ee/~earist/veebiarendus/rating.png).
+Kommentaaride lisamine tuleb kaasa eelnevalt mainitud mooduliga Product Comments. ![](http://www.tlu.ee/~earist/veebiarendus/rating.png)
 
 ## Saidil on kontaktivorm, soovitatavalt reCAPTCHA‘ga.
-Kuna reCAPTCHA lisamiseks pakub Prestashop vaid tasulisi mooduleid Prestashop Addons Marketplace keskkonnas üsna kalli hinnaga, siis neid ma tellima ei hakanud ning moodulite seas ei olnud ka teist alternatiivi. Selle asemel leidsin SlideCaptcha, allalaadimislink aadressil https://catalogo-onlinersi.net/en/add-ons-prestashop-modules/264-slide-captcha-prestashop-module.html . Selleks et moodul ise üles laadida, tuleb Modules and Services alt valida Add a New Module ning üles laadida antud .zip fail. Seejärel see moodul üles otsida, alla laadida, seadistada. Lisaks vastav koodirida {include file="$tpl_dir./../../modules/slidecaptcha/views/templates/front/slidecaptcha.tpl"} lisada contact-form.tpl (htdocs-themes-"teemanimi"-contact-form.tpl) soovitavale kohale. Peale seda tuli liikuda Advanced Parameters- Performance ning Template compilation muuta Force compilation'ks ja tühendada vahemälu, et muudatused ka kontakti lehel avalduksid. [Pilt 1](http://www.tlu.ee/~earist/veebiarendus/captcha.png) ja [pilt 2](http://www.tlu.ee/~earist/veebiarendus/include_captcha.png).
+Kuna reCAPTCHA lisamiseks pakub Prestashop vaid tasulisi mooduleid Prestashop Addons Marketplace keskkonnas üsna kalli hinnaga, siis neid ma tellima ei hakanud ning moodulite seas ei olnud ka teist alternatiivi. Selle asemel leidsin SlideCaptcha, allalaadimislink aadressil https://catalogo-onlinersi.net/en/add-ons-prestashop-modules/264-slide-captcha-prestashop-module.html . Selleks et moodul ise üles laadida, tuleb Modules and Services alt valida Add a New Module ning üles laadida antud .zip fail. Seejärel see moodul üles otsida, alla laadida, seadistada. Lisaks vastav koodirida {include file="$tpl_dir./../../modules/slidecaptcha/views/templates/front/slidecaptcha.tpl"} lisada contact-form.tpl (htdocs-themes-"teemanimi"-contact-form.tpl) soovitavale kohale. Peale seda tuli liikuda Advanced Parameters- Performance ning Template compilation muuta Force compilation'ks ja tühendada vahemälu, et muudatused ka kontakti lehel avalduksid. 
+![](http://www.tlu.ee/~earist/veebiarendus/captcha.png)
+![](http://www.tlu.ee/~earist/veebiarendus/include_captcha.png)
 
 ## Saidile on lisatud Google Analytics.
-[Link](http://www.tlu.ee/~earist/veebiarendus/analytics.png) tõestuseks.
+Pilt tõestuseks.
+![](http://www.tlu.ee/~earist/veebiarendus/analytics.png)
 
 ## Saidil on üks leht küljemenüüga alamlehtedest ja nendele saab ligi.
-[Pilt](http://www.tlu.ee/~earist/veebiarendus/kylgmenu.png).
+Pilt tõestuseks.
+![](http://www.tlu.ee/~earist/veebiarendus/kylgmenu.png)
 
 ## Saidil on galerii (töötab ka mobiilsel seadmel näpu pühkimisega), e-poe puhul toote juures tootepiltidele sama nõue.
 
@@ -50,7 +54,8 @@ Faviconina kasutasin veebilehel logo pilti. Selleks kasutasin Favicon & App Icon
 Abi leidsin aadressil http://www.templatemonster.com/help/prestashop-1-6-x-how-to-change-the-logo-and-favicon.html#gref
 
 ## Saidil on üles seatud A-B testimine.
-A-B testimiseks kasutasin [MockingFish'i](https://www.mockingfish.com/), valida saab A-B testimine ja heatmapi vahel. A-B testimise jaoks tuleb luua uus Experiment ning määrata mida muutma hakatakse. Muutsin teise versiooni puhul ära firma logo (inverted colors) ning seejärel tuleb vastav kood(script src="//control.mockingfish.com/js/011183.js" /script ) lisada oma faili (lisasin header faili). Lisada saab mitu katsetust korraga. [Pilt](http://www.tlu.ee/~earist/veebiarendus/muckingfish.png).
+A-B testimiseks kasutasin [MockingFish'i](https://www.mockingfish.com/), valida saab A-B testimine ja heatmapi vahel. A-B testimise jaoks tuleb luua uus Experiment ning määrata mida muutma hakatakse. Muutsin teise versiooni puhul ära firma logo (inverted colors) ning seejärel tuleb vastav kood(script src="//control.mockingfish.com/js/011183.js" /script ) lisada oma faili (lisasin header faili). Lisada saab mitu katsetust korraga. 
+![](http://www.tlu.ee/~earist/veebiarendus/muckingfish.png)
 
 ## Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.
 Olemas :)
