@@ -49,8 +49,8 @@ Kuna Prestashop pakub varundamiseks nüüd vaid tasulisi mooduleid nagu nt Cloud
 Faviconina kasutasin veebilehel logo pilti. Selleks kasutasin Favicon & App Icon Generator'it, kust allalaadides sain vajaliku .ico faili kätte. Preferences- Themes- Icons alt leiab Favicon'id, kuhu tuleb vastav .ico fail üles laadida. 
 Abi leidsin aadressil http://www.templatemonster.com/help/prestashop-1-6-x-how-to-change-the-logo-and-favicon.html#gref
 
-## Saidil on üles seatud A-B testimine (nt Google Analytcs’i kaudu).
-A-B testimine on loodud Google Analytics Experiment kaudu. ...
+## Saidil on üles seatud A-B testimine.
+A-B testimiseks kasutasin [MockingFish'i](https://www.mockingfish.com/), valida saab A-B testimine ja heatmapi vahel. A-B testimise jaoks tuleb luua uus Experiment ning määrata mida muutma hakatakse. Muutsin teise versiooni puhul ära firma logo (inverted colors) ning seejärel tuleb vastav kood(<script src="//control.mockingfish.com/js/011183.js"></script>) lisada oma faili (lisasin header faili). Lisada saab mitu katsetust korraga. [Pilt](http://www.tlu.ee/~earist/veebiarendus/muckingfish.png).
 
 ## Installeerimise juhis ja tõendus kogu eelpool loetletud funktsionaalsuste kohta GitHub’i Wik‘i keskkonnas.
 Olemas :)
